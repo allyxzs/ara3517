@@ -1,0 +1,10 @@
+name: ara3517
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ISO & Noise Storage Estimator — estimates cards and backups for high-ISO frames: gigabytes, per-card load and archive total (ARA 3517, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3517:
+    main: src/main.cr
